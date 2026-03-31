@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mi Blog Personal</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+
+  <header>
+    <div class="container">
+      <h1 class="logo">Mi Blog</h1>
+      <nav>
+        <a href="#">Inicio</a>
+        <a href="#">Artículos</a>
+        <a href="#">Sobre mí</a>
+        <a href="#">Contacto</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+
+    <section class="hero">
+      <h2>Bienvenido a mi blog</h2>
+      <p>Un espacio donde comparto ideas, experiencias y aprendizajes.</p>
+    </section>
+
+    <section class="posts" id="posts">
+
+      <article class="card">
+        <span class="tag">Tecnología</span>
+        <h3>Mi primer artículo</h3>
+        <p>Este es el resumen del primer artículo del blog. Aquí puedes escribir sobre cualquier tema que te apasione.</p>
+        <div class="card-footer">
+          <span class="date">28 mar 2026</span>
+          <button class="btn-read" onclick="openPost(1)">Leer más</button>
+        </div>
+      </article>
+
+      <article class="card">
+        <span class="tag">Diseño</span>
+        <h3>Aprendiendo CSS Grid</h3>
+        <p>CSS Grid es una de las herramientas más poderosas para crear layouts modernos y responsivos.</p>
+        <div class="card-footer">
+          <span class="date">29 mar 2026</span>
+          <button class="btn-read" onclick="openPost(2)">Leer más</button>
+        </div>
+      </article>
+
+      <article class="card">
+        <span class="tag">Git</span>
+        <h3>Cómo usar Git en tu día a día</h3>
+        <p>Guía práctica de los comandos Git más utilizados para mantener un historial limpio y organizado.</p>
+        <div class="card-footer">
+          <span class="date">31 mar 2026</span>
+          <button class="btn-read" onclick="openPost(3)">Leer más</button>
+        </div>
+      </article>
+
+    </section>
+
+  </main>
+
+  <!-- Modal -->
+  <div class="modal-overlay" id="modalOverlay">
+    <div class="modal">
+      <button class="modal-close" onclick="closePost()">✕</button>
+      <span class="tag" id="modalTag"></span>
+      <h2 id="modalTitle"></h2>
+      <p id="modalBody"></p>
+    </div>
+  </div>
+
+  <footer>
+    <div class="container">
+      <p>&copy; 2026 Mi Blog Personal. Hecho con HTML, CSS y JS.</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+
+</body>
+</html>
