@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Artículos | Mi Blog Personal</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+
+  <header>
+    <div class="container">
+      <h1 class="logo"><a href="index.html">Mi Blog</a></h1>
+      <nav>
+        <a href="index.html">Inicio</a>
+        <a href="articles.html" class="nav-active">Artículos</a>
+        <a href="about.html">Sobre mí</a>
+        <a href="contact.html">Contacto</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+
+    <section class="page-hero">
+      <h2>Todos los artículos</h2>
+      <p>Archivo completo de publicaciones del blog.</p>
+    </section>
+
+    <section class="articles-filter">
+      <button class="filter-btn active" onclick="filterArticles('all')">Todos</button>
+      <button class="filter-btn" onclick="filterArticles('Tecnología')">Tecnología</button>
+      <button class="filter-btn" onclick="filterArticles('Diseño')">Diseño</button>
+      <button class="filter-btn" onclick="filterArticles('Git')">Git</button>
+    </section>
+
+    <section class="articles-list" id="articlesList">
+
+      <article class="article-item" data-category="Tecnología">
+        <div class="article-meta">
+          <span class="tag">Tecnología</span>
+          <span class="date">28 mar 2026</span>
+        </div>
+        <h3>Mi primer artículo</h3>
+        <p>Este es el resumen del primer artículo del blog. Aquí puedes escribir sobre cualquier tema que te apasione.</p>
+        <a href="#" class="link-read">Leer artículo →</a>
+      </article>
+
+      <article class="article-item" data-category="Diseño">
+        <div class="article-meta">
+          <span class="tag">Diseño</span>
+          <span class="date">29 mar 2026</span>
+        </div>
+        <h3>Aprendiendo CSS Grid</h3>
+        <p>CSS Grid es una de las herramientas más poderosas para crear layouts modernos y responsivos.</p>
+        <a href="#" class="link-read">Leer artículo →</a>
+      </article>
+
+      <article class="article-item" data-category="Git">
+        <div class="article-meta">
+          <span class="tag">Git</span>
+          <span class="date">31 mar 2026</span>
+        </div>
+        <h3>Cómo usar Git en tu día a día</h3>
+        <p>Guía práctica de los comandos Git más utilizados para mantener un historial limpio y organizado.</p>
+        <a href="#" class="link-read">Leer artículo →</a>
+      </article>
+
+      <article class="article-item" data-category="Tecnología">
+        <div class="article-meta">
+          <span class="tag">Tecnología</span>
+          <span class="date">1 abr 2026</span>
+        </div>
+        <h3>Introducción a JavaScript moderno</h3>
+        <p>Arrow functions, destructuring, módulos ES6 y otras características clave del JavaScript actual.</p>
+        <a href="#" class="link-read">Leer artículo →</a>
+      </article>
+
+      <article class="article-item" data-category="Git">
+        <div class="article-meta">
+          <span class="tag">Git</span>
+          <span class="date">2 abr 2026</span>
+        </div>
+        <h3>Ramas en Git: cuándo y cómo usarlas</h3>
+        <p>Las ramas son la herramienta más poderosa de Git. Aprende a crearlas, fusionarlas y eliminarlas correctamente.</p>
+        <a href="#" class="link-read">Leer artículo →</a>
+      </article>
+
+      <article class="article-item" data-category="Diseño">
+        <div class="article-meta">
+          <span class="tag">Diseño</span>
+          <span class="date">3 abr 2026</span>
+        </div>
+        <h3>Variables CSS: diseño consistente</h3>
+        <p>Las custom properties de CSS te permiten mantener colores, fuentes y espaciados en un solo lugar.</p>
+        <a href="#" class="link-read">Leer artículo →</a>
+      </article>
+
+    </section>
+
+  </main>
+
+  <footer>
+    <div class="container">
+      <p>&copy; 2026 Mi Blog Personal. Hecho con HTML, CSS y JS.</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+  <script src="js/articles.js"></script>
+
+</body>
+</html>
