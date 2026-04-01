@@ -7,14 +7,18 @@
 
 /* Variables */
 :root {
-  --primary: #4f46e5;
-  --primary-hover: #4338ca;
-  --bg: #f8fafc;
+  --primary: #7c3aed;
+  --primary-hover: #6d28d9;
+  --accent: #ec4899;
+  --accent2: #06b6d4;
+  --bg: #f1f5f9;
   --surface: #ffffff;
-  --text: #1e293b;
-  --text-muted: #64748b;
-  --border: #e2e8f0;
-  --radius: 12px;
+  --text: #0f172a;
+  --text-muted: #475569;
+  --border: #dde3ee;
+  --radius: 14px;
+  --gradient: linear-gradient(135deg, #7c3aed 0%, #ec4899 100%);
+  --gradient-soft: linear-gradient(135deg, #ede9fe 0%, #fce7f3 100%);
 }
 
 body {
@@ -32,11 +36,14 @@ body {
 
 /* Header */
 header {
-  background-color: var(--surface);
+  background-color: rgba(255, 255, 255, 0.85);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
   border-bottom: 1px solid var(--border);
   position: sticky;
   top: 0;
   z-index: 100;
+  box-shadow: 0 1px 12px rgba(124, 58, 237, 0.08);
 }
 
 header .container {
@@ -48,8 +55,12 @@ header .container {
 
 .logo {
   font-size: 1.4rem;
-  font-weight: 700;
-  color: var(--primary);
+  font-weight: 800;
+  background: var(--gradient);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  letter-spacing: -0.5px;
 }
 
 nav {
@@ -71,17 +82,53 @@ nav a:hover {
 /* Hero */
 .hero {
   text-align: center;
-  padding: 3.5rem 0 2.5rem;
+  padding: 4.5rem 2rem 3.5rem;
+  background: var(--gradient-soft);
+  border-radius: 20px;
+  margin: 2rem 0;
+  position: relative;
+  overflow: hidden;
+}
+
+.hero::before {
+  content: '';
+  position: absolute;
+  top: -60px;
+  right: -60px;
+  width: 220px;
+  height: 220px;
+  background: radial-gradient(circle, rgba(124,58,237,0.15) 0%, transparent 70%);
+  border-radius: 50%;
+}
+
+.hero::after {
+  content: '';
+  position: absolute;
+  bottom: -40px;
+  left: -40px;
+  width: 180px;
+  height: 180px;
+  background: radial-gradient(circle, rgba(236,72,153,0.12) 0%, transparent 70%);
+  border-radius: 50%;
 }
 
 .hero h2 {
-  font-size: 2rem;
-  margin-bottom: 0.5rem;
+  font-size: 2.4rem;
+  font-weight: 800;
+  margin-bottom: 0.75rem;
+  background: var(--gradient);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  letter-spacing: -0.5px;
+  line-height: 1.2;
 }
 
 .hero p {
   color: var(--text-muted);
-  font-size: 1.1rem;
+  font-size: 1.15rem;
+  max-width: 480px;
+  margin: 0 auto;
 }
 
 /* Posts grid */
@@ -101,11 +148,37 @@ nav a:hover {
   display: flex;
   flex-direction: column;
   gap: 0.75rem;
-  transition: box-shadow 0.2s;
+  transition: box-shadow 0.25s, transform 0.25s;
+  border-top: 3px solid transparent;
+  background-clip: padding-box;
+  position: relative;
+}
+
+.card::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  border-radius: var(--radius);
+  opacity: 0;
+  transition: opacity 0.25s;
+  background: var(--gradient-soft);
+  z-index: 0;
+  pointer-events: none;
+}
+
+.card > * {
+  position: relative;
+  z-index: 1;
 }
 
 .card:hover {
-  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+  box-shadow: 0 8px 32px rgba(124, 58, 237, 0.15);
+  transform: translateY(-4px);
+  border-top-color: var(--primary);
+}
+
+.card:hover::before {
+  opacity: 1;
 }
 
 .card h3 {
@@ -133,28 +206,33 @@ nav a:hover {
 /* Tag */
 .tag {
   display: inline-block;
-  background: #eef2ff;
-  color: var(--primary);
-  font-size: 0.75rem;
-  font-weight: 600;
-  padding: 2px 10px;
+  background: var(--gradient);
+  color: #fff;
+  font-size: 0.72rem;
+  font-weight: 700;
+  padding: 3px 12px;
   border-radius: 999px;
+  letter-spacing: 0.3px;
+  text-transform: uppercase;
 }
 
 /* Button */
 .btn-read {
-  background: var(--primary);
+  background: var(--gradient);
   color: #fff;
   border: none;
-  padding: 6px 14px;
-  border-radius: 8px;
+  padding: 7px 18px;
+  border-radius: 999px;
   font-size: 0.85rem;
+  font-weight: 600;
   cursor: pointer;
-  transition: background 0.2s;
+  transition: box-shadow 0.2s, transform 0.2s;
+  box-shadow: 0 2px 10px rgba(124, 58, 237, 0.3);
 }
 
 .btn-read:hover {
-  background: var(--primary-hover);
+  box-shadow: 0 4px 18px rgba(124, 58, 237, 0.45);
+  transform: translateY(-1px);
 }
 
 /* Modal */
@@ -287,12 +365,13 @@ nav a.nav-active {
 
 .skill-tag {
   display: inline-block;
-  background: #eef2ff;
+  background: var(--gradient-soft);
   color: var(--primary);
   font-size: 0.8rem;
-  font-weight: 600;
-  padding: 4px 12px;
+  font-weight: 700;
+  padding: 4px 14px;
   border-radius: 999px;
+  border: 1px solid rgba(124, 58, 237, 0.2);
 }
 
 /* ---- ARTICLES ---- */
@@ -486,11 +565,13 @@ nav a.nav-active {
 
 /* Footer */
 footer {
-  border-top: 1px solid var(--border);
-  padding: 1.5rem 0;
+  background: var(--gradient);
+  border-top: none;
+  padding: 1.75rem 0;
   text-align: center;
-  color: var(--text-muted);
   font-size: 0.85rem;
+  color: rgba(255, 255, 255, 0.85);
+  margin-top: 3rem;
 }
 
 /* ---- SOCIAL ---- */
