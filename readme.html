@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>README | Mi Blog Personal</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+
+  <header>
+    <div class="container">
+      <h1 class="logo"><a href="index.html">Mi Blog</a></h1>
+      <nav>
+        <a href="index.html">Inicio</a>
+        <a href="articles.html">Artículos</a>
+        <a href="about.html">Sobre mí</a>
+        <a href="contact.html">Contacto</a>
+        <a href="social.html">Redes</a>
+        <a href="readme.html" class="nav-active">README</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+
+    <section class="page-hero">
+      <h2>README del proyecto</h2>
+      <p>Documentación completa del sitio y su estructura.</p>
+    </section>
+
+    <section class="readme-section">
+
+      <div class="readme-block">
+        <h3>¿Qué es este proyecto?</h3>
+        <p>Blog personal desarrollado con HTML, CSS y JavaScript puro como proyecto de práctica para aprender Git y buenas prácticas de desarrollo web. No utiliza frameworks ni librerías externas.</p>
+      </div>
+
+      <div class="readme-block">
+        <h3>Estructura del sitio</h3>
+        <table class="readme-table">
+          <thead>
+            <tr>
+              <th>Página</th>
+              <th>Archivo</th>
+              <th>Descripción</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Inicio</td>
+              <td><code>index.html</code></td>
+              <td>Página principal con tarjetas de artículos recientes y modal de vista previa</td>
+            </tr>
+            <tr>
+              <td>Artículos</td>
+              <td><code>articles.html</code></td>
+              <td>Archivo completo de artículos con filtro por categoría</td>
+            </tr>
+            <tr>
+              <td>Sobre mí</td>
+              <td><code>about.html</code></td>
+              <td>Información del autor, habilidades y motivación del blog</td>
+            </tr>
+            <tr>
+              <td>Contacto</td>
+              <td><code>contact.html</code></td>
+              <td>Formulario de contacto con validación en JavaScript</td>
+            </tr>
+            <tr>
+              <td>Redes</td>
+              <td><code>social.html</code></td>
+              <td>Links a perfiles de redes sociales del autor</td>
+            </tr>
+            <tr>
+              <td>README</td>
+              <td><code>readme.html</code></td>
+              <td>Esta página — documentación del proyecto</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="readme-block">
+        <h3>Estructura de archivos</h3>
+        <pre class="readme-pre">
+bestpractice/
+├── index.html
+├── articles.html
+├── about.html
+├── contact.html
+├── social.html
+├── readme.html
+├── css/
+│   └── styles.css
+└── js/
+    ├── main.js         ← modal de artículos
+    ├── articles.js     ← filtro por categoría
+    └── contact.js      ← validación del formulario</pre>
+      </div>
+
+      <div class="readme-block">
+        <h3>Tecnologías utilizadas</h3>
+        <ul class="readme-list">
+          <li><span class="skill-tag">HTML5</span> Estructura semántica de todas las páginas</li>
+          <li><span class="skill-tag">CSS3</span> Estilos, diseño responsive y animaciones</li>
+          <li><span class="skill-tag">JavaScript</span> Modal, filtros y validación de formulario</li>
+          <li><span class="skill-tag">Git</span> Control de versiones del proyecto</li>
+        </ul>
+      </div>
+
+      <div class="readme-block">
+        <h3>Funcionalidades</h3>
+        <ul class="readme-list">
+          <li>Navegación fija con links entre todas las páginas</li>
+          <li>Modal de vista previa de artículos (cierre con clic fuera o tecla Escape)</li>
+          <li>Filtro de artículos por categoría sin recarga de página</li>
+          <li>Formulario de contacto con validación del lado del cliente</li>
+          <li>Diseño responsive adaptado a móvil, tablet y escritorio</li>
+          <li>Tarjetas de redes sociales con colores de marca</li>
+        </ul>
+      </div>
+
+      <div class="readme-block">
+        <h3>Propósito del proyecto</h3>
+        <p>Este sitio fue creado específicamente para practicar flujos de trabajo con Git:</p>
+        <ul class="readme-list">
+          <li><code>git init</code> / <code>git init --bare</code></li>
+          <li><code>git add</code>, <code>git commit</code>, <code>git push</code></li>
+          <li><code>git reset --soft</code> / <code>--mixed</code> / <code>--hard</code></li>
+          <li><code>git branch</code>, <code>git checkout</code>, <code>git merge</code></li>
+          <li><code>git format-patch</code>, <code>git am</code></li>
+          <li><code>git reflog</code> para recuperación de commits</li>
+        </ul>
+      </div>
+
+    </section>
+
+  </main>
+
+  <footer>
+    <div class="container">
+      <p>© 2026 Mi Blog Personal. Proyecto de práctica Git.</p>
+    </div>
+  </footer>
+
+</body>
+</html>
