@@ -937,6 +937,104 @@ footer {
   border-color: var(--primary);
 }
 
+/* ---- HOBBIES ---- */
+:root {
+  --orange: #f97316;
+  --orange-dark: #ea580c;
+  --orange-light: #fb923c;
+  --orange-soft: #fff7ed;
+  --orange-border: rgba(249, 115, 22, 0.25);
+  --orange-gradient: linear-gradient(135deg, #f97316 0%, #fbbf24 100%);
+  --orange-gradient-soft: linear-gradient(135deg, #fff7ed 0%, #fef3c7 100%);
+}
+
+.hobbies-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 1.5rem;
+  padding-bottom: 3rem;
+}
+
+.hobby-card {
+  background: var(--orange-soft);
+  border: 1px solid var(--orange-border);
+  border-radius: var(--radius);
+  padding: 2rem 1.75rem;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.75rem;
+  position: relative;
+  overflow: hidden;
+  transition: box-shadow 0.25s, transform 0.25s;
+  border-top: 3px solid var(--orange-light);
+}
+
+.hobby-card::before {
+  content: '';
+  position: absolute;
+  top: -50px;
+  right: -50px;
+  width: 140px;
+  height: 140px;
+  background: radial-gradient(circle, rgba(249,115,22,0.12) 0%, transparent 70%);
+  border-radius: 50%;
+  pointer-events: none;
+}
+
+.hobby-card::after {
+  content: '';
+  position: absolute;
+  bottom: -30px;
+  left: -30px;
+  width: 100px;
+  height: 100px;
+  background: radial-gradient(circle, rgba(251,191,36,0.15) 0%, transparent 70%);
+  border-radius: 50%;
+  pointer-events: none;
+}
+
+.hobby-card:hover {
+  box-shadow: 0 8px 32px rgba(249, 115, 22, 0.2);
+  transform: translateY(-4px);
+  border-top-color: var(--orange);
+}
+
+.hobby-icon {
+  font-size: 2.5rem;
+  line-height: 1;
+  background: var(--orange-gradient);
+  -webkit-background-clip: text;
+  background-clip: text;
+  filter: saturate(1.2);
+  position: relative;
+  z-index: 1;
+}
+
+.hobby-card h3 {
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: var(--orange-dark);
+  position: relative;
+  z-index: 1;
+}
+
+.hobby-card p {
+  color: var(--text-muted);
+  font-size: 0.92rem;
+  line-height: 1.65;
+  position: relative;
+  z-index: 1;
+}
+
+/* page-hero naranja para hobbies */
+.hobbies-page .page-hero h2 {
+  background: var(--orange-gradient);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
 /* ---- REGISTER ---- */
 .register-wrapper {
   display: flex;
