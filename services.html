@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Servicios de Consultoría | Mi Blog Personal</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+
+  <header>
+    <div class="container">
+      <h1 class="logo"><a href="index.html">Mi Blog</a></h1>
+      <nav>
+        <a href="index.html">Inicio</a>
+        <a href="articles.html">Artículos</a>
+        <a href="about.html">Sobre mí</a>
+        <a href="hobbies.html">Hobbies</a>
+        <a href="services.html" class="nav-active">Servicios</a>
+        <a href="contact.html">Contacto</a>
+        <a href="social.html">Redes</a>
+        <a href="readme.html">README</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+
+    <section class="page-hero">
+      <h2>Servicios de Consultoría</h2>
+      <p>Soluciones personalizadas para llevar tu proyecto al siguiente nivel.</p>
+    </section>
+
+    <!-- Servicios ofrecidos -->
+    <section class="services-grid">
+
+      <div class="service-card">
+        <div class="service-icon">💻</div>
+        <h3>Desarrollo Web</h3>
+        <p>Diseño y desarrollo de sitios web modernos, responsivos y optimizados con HTML, CSS y JavaScript.</p>
+        <ul class="service-list">
+          <li>Landing pages</li>
+          <li>Portafolios profesionales</li>
+          <li>Sitios corporativos</li>
+        </ul>
+      </div>
+
+      <div class="service-card">
+        <div class="service-icon">🔧</div>
+        <h3>Consultoría Técnica</h3>
+        <p>Asesoría en arquitectura de proyectos, buenas prácticas de código y flujos de trabajo con Git.</p>
+        <ul class="service-list">
+          <li>Revisión de código</li>
+          <li>Estrategias Git para equipos</li>
+          <li>Optimización de flujos</li>
+        </ul>
+      </div>
+
+      <div class="service-card">
+        <div class="service-icon">🎓</div>
+        <h3>Mentoría y Formación</h3>
+        <p>Sesiones personalizadas para desarrolladores que quieren mejorar sus habilidades técnicas.</p>
+        <ul class="service-list">
+          <li>Fundamentos de programación</li>
+          <li>Control de versiones con Git</li>
+          <li>Metodologías de desarrollo</li>
+        </ul>
+      </div>
+
+      <div class="service-card">
+        <div class="service-icon">📊</div>
+        <h3>Auditoría de Proyectos</h3>
+        <p>Análisis integral de tu proyecto para identificar áreas de mejora en rendimiento y estructura.</p>
+        <ul class="service-list">
+          <li>Análisis de rendimiento</li>
+          <li>Revisión de seguridad básica</li>
+          <li>Informe de recomendaciones</li>
+        </ul>
+      </div>
+
+    </section>
+
+    <!-- Formulario de consulta -->
+    <section class="consulting-form-section">
+      <h2>¿Cuál es tu necesidad?</h2>
+      <p>Cuéntame sobre tu proyecto y te responderé con una propuesta personalizada.</p>
+
+      <form class="consulting-form" id="consultingForm" novalidate>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label for="cName">Nombre completo</label>
+            <input type="text" id="cName" name="cName" placeholder="Tu nombre" required />
+            <span class="form-error" id="cNameError"></span>
+          </div>
+          <div class="form-group">
+            <label for="cEmail">Correo electrónico</label>
+            <input type="email" id="cEmail" name="cEmail" placeholder="tucorreo@ejemplo.com" required />
+            <span class="form-error" id="cEmailError"></span>
+          </div>
+        </div>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label for="cCompany">Empresa / Proyecto</label>
+            <input type="text" id="cCompany" name="cCompany" placeholder="Nombre de tu empresa o proyecto" />
+          </div>
+          <div class="form-group">
+            <label for="cService">Servicio de interés</label>
+            <select id="cService" name="cService" required>
+              <option value="">Selecciona un servicio</option>
+              <option value="desarrollo">Desarrollo Web</option>
+              <option value="consultoria">Consultoría Técnica</option>
+              <option value="mentoria">Mentoría y Formación</option>
+              <option value="auditoria">Auditoría de Proyectos</option>
+              <option value="otro">Otro</option>
+            </select>
+            <span class="form-error" id="cServiceError"></span>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="cBudget">Presupuesto estimado</label>
+          <select id="cBudget" name="cBudget">
+            <option value="">Selecciona un rango</option>
+            <option value="menos500">Menos de $500 USD</option>
+            <option value="500-1000">$500 – $1,000 USD</option>
+            <option value="1000-3000">$1,000 – $3,000 USD</option>
+            <option value="mas3000">Más de $3,000 USD</option>
+            <option value="por-definir">Por definir</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label for="cDescription">Describe tu necesidad</label>
+          <textarea id="cDescription" name="cDescription" rows="5"
+            placeholder="Cuéntame sobre tu proyecto, qué problema quieres resolver, plazos estimados, etc." required></textarea>
+          <span class="form-error" id="cDescriptionError"></span>
+        </div>
+
+        <div class="form-group">
+          <label for="cTimeline">¿Cuándo necesitas empezar?</label>
+          <select id="cTimeline" name="cTimeline">
+            <option value="">Selecciona una opción</option>
+            <option value="inmediato">Lo antes posible</option>
+            <option value="1mes">En el próximo mes</option>
+            <option value="3meses">En los próximos 3 meses</option>
+            <option value="explorando">Solo estoy explorando opciones</option>
+          </select>
+        </div>
+
+        <button type="submit" class="btn-submit">Enviar consulta</button>
+
+        <div class="form-success" id="consultingSuccess">
+          ✅ ¡Gracias! Recibí tu consulta y te responderé en menos de 48 horas.
+        </div>
+
+      </form>
+    </section>
+
+  </main>
+
+  <footer>
+    <div class="container">
+      <p>© 2026 Mi Blog Personal · Hecho con HTML, CSS y JS</p>
+    </div>
+  </footer>
+
+  <script src="js/services.js"></script>
+</body>
+</html>
