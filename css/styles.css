@@ -304,6 +304,89 @@ nav a.nav-active {
   font-size: 1.1rem;
 }
 
+/* ---- PROFESSION (index) ---- */
+.profession {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 2rem 2.5rem;
+  margin-bottom: 2rem;
+  position: relative;
+  overflow: hidden;
+}
+
+.profession::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 5px;
+  height: 100%;
+  background: var(--gradient);
+  border-radius: var(--radius) 0 0 var(--radius);
+}
+
+.profession-header {
+  display: flex;
+  align-items: center;
+  gap: 1.25rem;
+  margin-bottom: 1rem;
+}
+
+.profession-icon {
+  font-size: 2.5rem;
+  line-height: 1;
+  flex-shrink: 0;
+}
+
+.profession-title {
+  font-size: 1.5rem;
+  font-weight: 800;
+  background: var(--gradient);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  line-height: 1.2;
+  margin-bottom: 0.2rem;
+}
+
+.profession-subtitle {
+  color: var(--text-muted);
+  font-size: 0.9rem;
+  font-weight: 500;
+}
+
+.profession-description {
+  color: var(--text-muted);
+  font-size: 0.97rem;
+  line-height: 1.7;
+  margin-bottom: 1.25rem;
+}
+
+.profession-skills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.prof-tag {
+  display: inline-block;
+  background: var(--gradient-soft);
+  color: var(--primary);
+  font-size: 0.8rem;
+  font-weight: 700;
+  padding: 5px 14px;
+  border-radius: 999px;
+  border: 1px solid rgba(124, 58, 237, 0.2);
+  transition: background 0.2s, color 0.2s;
+}
+
+.prof-tag:hover {
+  background: var(--gradient);
+  color: #fff;
+  border-color: transparent;
+}
+
 /* ---- ABOUT ---- */
 .about-grid {
   display: grid;
@@ -852,6 +935,104 @@ footer {
 .form-group select:focus {
   outline: none;
   border-color: var(--primary);
+}
+
+/* ---- HOBBIES ---- */
+:root {
+  --orange: #f97316;
+  --orange-dark: #ea580c;
+  --orange-light: #fb923c;
+  --orange-soft: #fff7ed;
+  --orange-border: rgba(249, 115, 22, 0.25);
+  --orange-gradient: linear-gradient(135deg, #f97316 0%, #fbbf24 100%);
+  --orange-gradient-soft: linear-gradient(135deg, #fff7ed 0%, #fef3c7 100%);
+}
+
+.hobbies-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 1.5rem;
+  padding-bottom: 3rem;
+}
+
+.hobby-card {
+  background: var(--orange-soft);
+  border: 1px solid var(--orange-border);
+  border-radius: var(--radius);
+  padding: 2rem 1.75rem;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.75rem;
+  position: relative;
+  overflow: hidden;
+  transition: box-shadow 0.25s, transform 0.25s;
+  border-top: 3px solid var(--orange-light);
+}
+
+.hobby-card::before {
+  content: '';
+  position: absolute;
+  top: -50px;
+  right: -50px;
+  width: 140px;
+  height: 140px;
+  background: radial-gradient(circle, rgba(249,115,22,0.12) 0%, transparent 70%);
+  border-radius: 50%;
+  pointer-events: none;
+}
+
+.hobby-card::after {
+  content: '';
+  position: absolute;
+  bottom: -30px;
+  left: -30px;
+  width: 100px;
+  height: 100px;
+  background: radial-gradient(circle, rgba(251,191,36,0.15) 0%, transparent 70%);
+  border-radius: 50%;
+  pointer-events: none;
+}
+
+.hobby-card:hover {
+  box-shadow: 0 8px 32px rgba(249, 115, 22, 0.2);
+  transform: translateY(-4px);
+  border-top-color: var(--orange);
+}
+
+.hobby-icon {
+  font-size: 2.5rem;
+  line-height: 1;
+  background: var(--orange-gradient);
+  -webkit-background-clip: text;
+  background-clip: text;
+  filter: saturate(1.2);
+  position: relative;
+  z-index: 1;
+}
+
+.hobby-card h3 {
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: var(--orange-dark);
+  position: relative;
+  z-index: 1;
+}
+
+.hobby-card p {
+  color: var(--text-muted);
+  font-size: 0.92rem;
+  line-height: 1.65;
+  position: relative;
+  z-index: 1;
+}
+
+/* page-hero naranja para hobbies */
+.hobbies-page .page-hero h2 {
+  background: var(--orange-gradient);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
 }
 
 /* ---- REGISTER ---- */
