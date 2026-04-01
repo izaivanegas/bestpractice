@@ -1,0 +1,25 @@
+From a61a9ea53f4f6131649238ded070162e2f8cbc49 Mon Sep 17 00:00:00 2001
+From: izaivanegas <62458337+izaivanegas@users.noreply.github.com>
+Date: Tue, 31 Mar 2026 17:58:58 -0600
+Subject: [PATCH] update to patch
+
+---
+ index.html | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+
+diff --git a/index.html b/index.html
+index 125924c..71f59d9 100644
+--- a/index.html
++++ b/index.html
+@@ -3,7 +3,7 @@
+ <head>
+   <meta charset="UTF-8" />
+   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+-  <title>Mi Blog Personal</title>
++  <title>Mi Blog Personal - Izai Vanegas</title>
+   <link rel="stylesheet" href="css/styles.css" />
+ </head>
+ <body>
+-- 
+2.50.1
+
